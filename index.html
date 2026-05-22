@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURA — Minimal yet enough. Premium wireless earbuds engineered for pure sound. Experience the intersection of design and acoustics.">
+    <title>AURA — Minimal Yet Enough</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&family=Outfit:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-brand">AURA</div>
+            <div class="preloader-bar-track">
+                <div class="preloader-bar-fill" id="preloaderBar"></div>
+            </div>
+            <div class="preloader-percent" id="preloaderPercent">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-brand">AURA</div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#features" class="nav-link">Features</a>
+            <a href="#crafted" class="nav-link">Crafted</a>
+            <a href="#footer" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-cta">
+            <button class="btn-ghost" id="navExploreBtn">Explore</button>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-fill" id="scrollProgressFill"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-content">
+            <div class="hero-eyebrow" id="heroEyebrow">INTRODUCING</div>
+            <h1 class="hero-title" id="heroTitle">AURA</h1>
+            <p class="hero-subtitle" id="heroSubtitle">Minimal yet enough.</p>
+            <div class="hero-scroll-hint" id="heroScrollHint">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Canvas Sequence Section -->
+    <section id="sequence" class="section sequence-section">
+        <canvas id="sequenceCanvas"></canvas>
+
+        <!-- Text overlays that appear at specific scroll positions -->
+        <div class="sequence-overlay" id="overlay-intro" data-start="0.00" data-end="0.12">
+            <div class="overlay-content overlay-center">
+                <h2 class="overlay-title">Pure Black.</h2>
+                <p class="overlay-text">A statement in silence.</p>
+            </div>
+        </div>
+
+        <div class="sequence-overlay" id="overlay-design" data-start="0.14" data-end="0.28">
+            <div class="overlay-content overlay-left">
+                <div class="overlay-label">DESIGN</div>
+                <h2 class="overlay-title">Sculpted<br>Precision</h2>
+                <p class="overlay-text">Every curve is intentional. Every surface, considered.<br>Clean lines meet organic form.</p>
+            </div>
+        </div>
+
+        <div class="sequence-overlay" id="overlay-touch" data-start="0.30" data-end="0.42">
+            <div class="overlay-content overlay-right">
+                <div class="overlay-label">TOUCH</div>
+                <h2 class="overlay-title">Touch<br>Control</h2>
+                <p class="overlay-text">Intuitive capacitive surface.<br>One tap. Total control.</p>
+            </div>
+        </div>
+
+        <div class="sequence-overlay" id="overlay-explode" data-start="0.44" data-end="0.58">
+            <div class="overlay-content overlay-center">
+                <h2 class="overlay-title overlay-title-large">What's Inside</h2>
+                <p class="overlay-text">Engineered from the inside out.</p>
+            </div>
+        </div>
+
+        <div class="sequence-overlay" id="overlay-driver" data-start="0.60" data-end="0.72">
+            <div class="overlay-content overlay-left">
+                <div class="overlay-label">DRIVER</div>
+                <h2 class="overlay-title">14.2mm<br>Custom Driver</h2>
+                <p class="overlay-text">Gold-plated voice coil delivers<br>rich, expansive soundstage.</p>
+            </div>
+        </div>
+
+        <div class="sequence-overlay" id="overlay-chip" data-start="0.74" data-end="0.85">
+            <div class="overlay-content overlay-right">
+                <div class="overlay-label">CHIPSET</div>
+                <h2 class="overlay-title">Smart<br>Acoustics</h2>
+                <p class="overlay-text">Custom PCB with intelligent DSP.<br>Adaptive noise profiles in real-time.</p>
+            </div>
+        </div>
+
+        <div class="sequence-overlay" id="overlay-finale" data-start="0.88" data-end="1.00">
+            <div class="overlay-content overlay-center">
+                <h2 class="overlay-title overlay-title-large">AURA</h2>
+                <p class="overlay-text overlay-text-large">Minimal yet enough.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+        <div class="features-header">
+            <div class="section-label">SPECIFICATIONS</div>
+            <h2 class="section-title">Built Different.</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" id="featureCard1">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Hi-Res Audio</h3>
+                <p class="feature-desc">24-bit/96kHz lossless codec support. Hear every detail the artist intended.</p>
+            </div>
+            <div class="feature-card" id="featureCard2">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <path d="M18.36 19.61A9 9 0 105.64 4.39" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M15.54 16.54A5 5 0 108.46 7.46" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <circle cx="12" cy="12" r="1" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Active Noise Cancellation</h3>
+                <p class="feature-desc">Adaptive ANC with transparency mode. Your world, your rules.</p>
+            </div>
+            <div class="feature-card" id="featureCard3">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="6" width="6" height="12" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                        <rect x="10" y="3" width="6" height="18" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                        <rect x="18" y="8" width="4" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">36H Battery</h3>
+                <p class="feature-desc">8 hours per charge. 28 more with the case. 10 min charge = 2 hours play.</p>
+            </div>
+            <div class="feature-card" id="featureCard4">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">IPX5 Rated</h3>
+                <p class="feature-desc">Sweat-proof and rain-resistant. Built for every moment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crafted By Section -->
+    <section id="crafted" class="section crafted-section">
+        <div class="crafted-content">
+            <div class="section-label">THE CREATOR</div>
+            <h2 class="crafted-title">Crafted by</h2>
+            <div class="crafted-name">Girikshit Kumar</div>
+            <p class="crafted-desc">
+                A vision brought to life through meticulous 3D modeling — 
+                every polygon, every reflection, every shadow designed with purpose.
+                This is where art meets engineering.
+            </p>
+            <div class="crafted-signature">
+                <div class="signature-line"></div>
+                <span>AURA × GK</span>
+                <div class="signature-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer-section">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">AURA</div>
+                <p class="footer-tagline">Minimal yet enough.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#">Overview</a>
+                    <a href="#">Specs</a>
+                    <a href="#">Design</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="#">Contact</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Warranty</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA. Designed by Girikshit Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
